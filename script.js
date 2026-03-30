@@ -15,4 +15,4 @@
 let n1 = parseInt(prompt('Digite um número: '));
 let n2 = parseInt(prompt('Digite outro número: '));
 alert(`A soma desses números é igual a: ${n1 + n2}`);
-alert(`O produto desses números será de: ${n1 * n2}`);
+alert(`O produto desses números será de: ${n1 * n2}`); 
