@@ -9,7 +9,7 @@
 //let idade = parseInt(prompt('Digite sua idade: '));
 
 //let idadeInt = parseInt(idade);
-//idade = parseInt(idade);
+//idade = parseInt(idade); 
 //alert(`Legal, você terá ${idade + 25} daqui à 25 anos`);
 
 let n1 = parseInt(prompt('Digite um número: '));
